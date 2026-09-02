@@ -1,0 +1,8 @@
+
+# 活动标签页模块
+
+将您所在的当前标签页设置为活动标签页。在这里，“活动标签页”是指那些需要使用标签页的模块将会执行操作的标签页，比如截图模块。
+
+例如，当你想要对你正在浏览的网站进行截图或执行JavaScript代码时，你可以先使用活动标签页模块，然后再连接其他模块，如[截图模块](/qmhdl1027/automa-JJC/wiki/blocks-take-screenshot)或[JavaScript代码模块](/qmhdl1027/automa-JJC/wiki/blocks-javascript-code)。
+
+![活动标签页示例](https://raw.githubusercontent.com/wiki/qmhdl1027/automa-JJC/images/blocks/chrome_J5wCfHbV0k_cadz80.png)

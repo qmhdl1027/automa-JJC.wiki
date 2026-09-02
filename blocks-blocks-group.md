@@ -1,0 +1,8 @@
+
+# 模块组
+
+将其他模块组合在一个容器内，这样可以使工作流看起来更加有条理。
+
+模块组内的模块将根据从上到下的模块顺序依次执行。
+
+![Group](https://raw.githubusercontent.com/wiki/qmhdl1027/automa-JJC/images/blocks/chrome_wH5Q79djOe_wlbudv.png)

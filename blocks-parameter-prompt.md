@@ -1,0 +1,10 @@
+
+# 参数提示模块
+显示一个弹窗提示，让用户输入数据。
+
+![提示模块](https://raw.githubusercontent.com/wiki/qmhdl1027/automa-JJC/images/blocks/chrome_72yxN1cG5r_wofhvv.png)
+
+- **超时** <br />
+  用户输入参数的最大时间，单位为毫秒。如果达到超时时间，工作流将继续执行下一个模块。
+- **插入参数** <br />
+  用户需要输入的[参数](/qmhdl1027/automa-JJC/wiki/workflow-parameters#add-a-parameter)。

@@ -1,0 +1,15 @@
+
+# 触发事件模块
+
+触发一个元素的事件。
+
+- **元素选择器** <br>
+  [元素选择器](/qmhdl1027/automa-JJC/wiki/workflow-element-selector)。
+
+- **事件** <br>
+  你想要触发的事件。
+
+- **选项** <br>
+  事件的选项。
+
+<!--@include: ../parts/blocks-interaction-note.md-->
